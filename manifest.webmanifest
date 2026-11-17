@@ -1,0 +1,17 @@
+{
+  "name": "Kokpit",
+  "short_name": "Kokpit",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f141b",
+  "theme_color": "#0f141b",
+  "lang": "tr",
+  "icons": [
+    {"src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "ikon-maskeli-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
