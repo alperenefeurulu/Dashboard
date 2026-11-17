@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f141b">
+<meta name="application-name" content="Kokpit">
+<meta name="apple-mobile-web-app-title" content="Kokpit">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="referrer" content="no-referrer">
+<title>Kokpit</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="ikon-180.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<!-- Kokpit uygulaması (2026-12-11). Kaynak: alef-deneyim/kokpit/ · üretim: kokpit_topla.py.
+     Bu dosyada ve app.js'te kişisel bilgi yok; veriler veri.json (ana parola) ve ozel.json
+     (özel parola) içinde AES-GCM ile şifreli durur, çözme yalnız telefonda olur. -->
+<link rel="stylesheet" href="stil.css?v=a1c6128f29">
+</head>
+<body data-t="0">
+<div class="kilit gizli" id="giris">
+  <div class="logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+  <h1>KOKPİT</h1>
+  <p>Panonun parolasını yaz. Bu cihazda bir kez yazman yeter.</p>
+  <form class="kform" id="girisForm" autocomplete="on">
+    <input type="text" name="username" value="Kokpit" autocomplete="username" hidden>
+    <input id="girisParola" type="password" autocomplete="current-password" placeholder="Parola" required>
+    <label><input id="girisHatirla" type="checkbox" checked> Bu cihazda hatırla</label>
+    <button class="btn">Aç</button>
+    <p class="hata" id="girisHata"></p>
+  </form>
+</div>
+<div class="app gizli" id="uygulama">
+  <header><b>KOKPİT</b><span id="durum"></span></header>
+  <div class="tab on" id="t0"></div>
+  <div class="tab" id="t1"></div>
+  <div class="tab" id="t2"></div>
+  <div class="tab" id="t3"></div>
+  <div class="tab" id="t4"></div>
+  <div class="spacer"></div>
+  <nav id="nav">
+    <button class="on" data-t="0"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Gösterge</button>
+    <button data-t="1"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg>Para</button>
+    <button data-t="2"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>Sağlık</button>
+    <button data-t="3"><svg viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8H4z"/><path d="M10 19v-5h4v5"/></svg>Ev</button>
+    <button data-t="4"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>Garaj</button>
+  </nav>
+</div>
+
+<script src="app.js?v=a1c6128f29"></script>
+</body>
+</html>
